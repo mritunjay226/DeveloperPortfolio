@@ -1,0 +1,19 @@
+========================================
+Name: <Mritunjay Mishra> | Roll No: <2601730101>
+Date: Thu Dec  3 21:06:37 UTC 2026
+========================================
+
+--- CPU Information ---
+CPU(s):                                  16
+Model name:                              13th Gen Intel(R) Core(TM) i5-13450HX
+
+--- Memory Usage ---
+Total: 7.6Gi | Used: 551Mi
+
+--- Top 3 Processes by CPU ---
+    PID COMMAND         %CPU
+     91 systemd-udevd    0.0
+      1 systemd          0.0
+   1360 wsl-pro-service  0.0
+
+Report generated successfully.
